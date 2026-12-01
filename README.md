@@ -26,10 +26,10 @@ Building resilient mobile ecosystems and AI memory infrastructure.<br/>
 **Writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [Google Authenticator iOS 27 Crash: Locked Out of 2FA?](https://meetcyber.net/google-authenticator-ios-27-crash-locked-out-of-2fa-278014373841?source=rss-237f5450cc5e------2)
 - [MCP 2.0 Explained: No More Sessions, No More Handshake, and Why Developers Should Care](https://thejenildgohel.medium.com/mcp-2-0-explained-no-more-sessions-no-more-handshake-and-why-developers-should-care-e31c8c80016c?source=rss-237f5450cc5e------2)
 - [MacBook Neo 2: 12GB RAM Fixes the Biggest Weakness, But the Price Is the Catch](https://thejenildgohel.medium.com/macbook-neo-2-12gb-ram-fixes-the-biggest-weakness-but-the-price-is-the-catch-119ae48fefcb?source=rss-237f5450cc5e------2)
 - [AI Mobile App Testing: 20 Claude Code Agents on 20 Phones for $0 &lpar;Read the Catches&rpar;](https://thejenildgohel.medium.com/ai-mobile-app-testing-20-claude-code-agents-on-20-phones-for-0-read-the-catches-e154e631e5f0?source=rss-237f5450cc5e------2)
-- [TokenEconomizer: Microsoft’s Open-Source Plugin That Claims to Cut Claude Code Costs by 18–31%](https://thejenildgohel.medium.com/tokeneconomizer-microsofts-open-source-plugin-that-claims-to-cut-claude-code-costs-by-18-31-cdee7cee2a3d?source=rss-237f5450cc5e------2)
-- [ego Lite Browser Review: I Replaced Chrome at Home, But Not at Work &lpar;Yet&rpar;](https://thejenildgohel.medium.com/ego-lite-browser-review-i-replaced-chrome-at-home-but-not-at-work-yet-bae1a699af47?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
+- [TokenEconomizer: Microsoft’s Open-Source Plugin That Claims to Cut Claude Code Costs by 18–31%](https://thejenildgohel.medium.com/tokeneconomizer-microsofts-open-source-plugin-that-claims-to-cut-claude-code-costs-by-18-31-cdee7cee2a3d?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://jenildgohel.vercel.app/blog)
