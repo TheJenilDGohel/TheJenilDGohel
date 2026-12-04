@@ -26,10 +26,10 @@ Building resilient mobile ecosystems and AI memory infrastructure.<br/>
 **Writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [Apple&#39;s App of the Year Skipped AI. That&#39;s the Point.](https://thejenildgohel.medium.com/apples-app-of-the-year-skipped-ai-that-s-the-point-cd45a4f03476?source=rss-237f5450cc5e------2)
 - [Flutter Logger Package in the AI Era: I Evolved My Own Instead of Starting Over](https://blog.stackademic.com/flutter-logger-package-in-the-ai-era-i-evolved-my-own-instead-of-starting-over-00d615e94ec6?source=rss-237f5450cc5e------2)
 - [AI Agent Sandboxing: AWS Greenlight &amp; Strands Box Explained](https://meetcyber.net/ai-agent-sandboxing-aws-greenlight-strands-box-explained-2c2a21349bef?source=rss-237f5450cc5e------2)
 - [FastLottie for Flutter: Is It Really Faster Than Native?](https://thejenildgohel.medium.com/fastlottie-for-flutter-is-it-really-faster-than-native-165fae8ecd0f?source=rss-237f5450cc5e------2)
-- [Google Authenticator iOS 27 Crash: Locked Out of 2FA?](https://meetcyber.net/google-authenticator-ios-27-crash-locked-out-of-2fa-278014373841?source=rss-237f5450cc5e------2)
-- [MCP 2.0 Explained: No More Sessions, No More Handshake, and Why Developers Should Care](https://thejenildgohel.medium.com/mcp-2-0-explained-no-more-sessions-no-more-handshake-and-why-developers-should-care-e31c8c80016c?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
+- [Google Authenticator iOS 27 Crash: Locked Out of 2FA?](https://meetcyber.net/google-authenticator-ios-27-crash-locked-out-of-2fa-278014373841?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://jenildgohel.vercel.app/blog)
