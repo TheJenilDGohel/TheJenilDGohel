@@ -26,10 +26,10 @@ Building resilient mobile ecosystems and AI memory infrastructure.<br/>
 **Writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [Flutter Pigeon: I Forked a Jailbreak Detection Plugin and Stopped Writing MethodChannels](https://meetcyber.net/flutter-pigeon-i-forked-a-jailbreak-detection-plugin-and-stopped-writing-methodchannels-c0d3585f7304?source=rss-237f5450cc5e------2)
 - [Apple&#39;s App of the Year Skipped AI. That&#39;s the Point.](https://thejenildgohel.medium.com/apples-app-of-the-year-skipped-ai-that-s-the-point-cd45a4f03476?source=rss-237f5450cc5e------2)
 - [Flutter Logger Package in the AI Era: I Evolved My Own Instead of Starting Over](https://blog.stackademic.com/flutter-logger-package-in-the-ai-era-i-evolved-my-own-instead-of-starting-over-00d615e94ec6?source=rss-237f5450cc5e------2)
 - [AI Agent Sandboxing: AWS Greenlight &amp; Strands Box Explained](https://meetcyber.net/ai-agent-sandboxing-aws-greenlight-strands-box-explained-2c2a21349bef?source=rss-237f5450cc5e------2)
-- [FastLottie for Flutter: Is It Really Faster Than Native?](https://thejenildgohel.medium.com/fastlottie-for-flutter-is-it-really-faster-than-native-165fae8ecd0f?source=rss-237f5450cc5e------2)
-- [Google Authenticator iOS 27 Crash: Locked Out of 2FA?](https://meetcyber.net/google-authenticator-ios-27-crash-locked-out-of-2fa-278014373841?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
+- [FastLottie for Flutter: Is It Really Faster Than Native?](https://thejenildgohel.medium.com/fastlottie-for-flutter-is-it-really-faster-than-native-165fae8ecd0f?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://jenildgohel.vercel.app/blog)
