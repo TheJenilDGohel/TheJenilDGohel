@@ -26,10 +26,10 @@ Building resilient mobile ecosystems and AI memory infrastructure.<br/>
 **Writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [LawfulRAT macOS Malware: The Rust Trojan That Works on Your Mac While Your Screen Stays Empty](https://meetcyber.net/lawfulrat-macos-malware-the-rust-trojan-that-works-on-your-mac-while-your-screen-stays-empty-bab74a2010a2?source=rss-237f5450cc5e------2)
 - [Rust Mobile OS for Old Phones: I Found Cheip OS and It’s the Idea I Had Last Week](https://thejenildgohel.medium.com/rust-mobile-os-for-old-phones-i-found-cheip-os-and-its-the-idea-i-had-last-week-40b3a8f3fbc1?source=rss-237f5450cc5e------2)
 - [Flutter Pigeon: I Forked a Jailbreak Detection Plugin and Stopped Writing MethodChannels](https://meetcyber.net/flutter-pigeon-i-forked-a-jailbreak-detection-plugin-and-stopped-writing-methodchannels-c0d3585f7304?source=rss-237f5450cc5e------2)
 - [Apple&#39;s App of the Year Skipped AI. That&#39;s the Point.](https://thejenildgohel.medium.com/apples-app-of-the-year-skipped-ai-that-s-the-point-cd45a4f03476?source=rss-237f5450cc5e------2)
-- [Flutter Logger Package in the AI Era: I Evolved My Own Instead of Starting Over](https://blog.stackademic.com/flutter-logger-package-in-the-ai-era-i-evolved-my-own-instead-of-starting-over-00d615e94ec6?source=rss-237f5450cc5e------2)
-- [AI Agent Sandboxing: AWS Greenlight &amp; Strands Box Explained](https://meetcyber.net/ai-agent-sandboxing-aws-greenlight-strands-box-explained-2c2a21349bef?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
+- [Flutter Logger Package in the AI Era: I Evolved My Own Instead of Starting Over](https://blog.stackademic.com/flutter-logger-package-in-the-ai-era-i-evolved-my-own-instead-of-starting-over-00d615e94ec6?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://jenildgohel.vercel.app/blog)
