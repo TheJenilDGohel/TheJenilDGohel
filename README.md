@@ -1,28 +1,20 @@
 <div align="center">
+  <img src="assets/compact-profile-hero.webp" width="100%" alt="Jenil D Gohel — Flutter, mobile and AI. Illustrated 8-bit developer at a moonlit workstation." />
+</div>
 
-<img src="assets/illustrated-profile-hero.webp" width="100%" alt="Jenil D Gohel — Flutter, mobile and AI. Illustrated 8-bit developer workstation at night." />
+# I build things, break things, and write about both.
 
-# Jenil D Gohel
-
-**Mobile architecture · Secure mobile engineering · AI developer tooling**
+I'm **Jenil D Gohel**, a Flutter developer building open-source packages, secure mobile apps and AI developer tools.
 
 [Portfolio](https://jenildgohel.vercel.app) · [LinkedIn](https://linkedin.com/in/the-jenil-d-gohel) · [Medium](https://thejenildgohel.medium.com) · [X](https://x.com/TheJenilDGohel) · [Email](mailto:dev.jenildgohel@gmail.com)
 
-</div>
+## 01 / Start here
 
-## 01 / What I build
-
-I build mobile applications, developer tools and open-source packages. Flutter and Dart are my home base; I work across native platform boundaries when the problem calls for it.
-
-- **Mobile architecture:** production-oriented Flutter patterns, reactive state, predictable networking, scaffolding and analyzer-enforced architecture.
-- **Mobile security:** Android and iOS root/jailbreak detection, tamper checks, native bridges and secure application design.
-- **AI &amp; developer tooling:** Model Context Protocol (MCP), device automation, local-first runtimes and coding-agent guardrails.
+- **[Flutter-RxDart-Base](https://github.com/TheJenilDGohel/Flutter-RxDart-Base)** · [Docs](https://thejenildgohel.github.io/Flutter-RxDart-Base/) — RxDart + Redux architecture, Mason scaffolding and analyzer rules.
+- **[Snap Logger 0.0.3](https://pub.dev/packages/snap_logger)** · `flutter pub add snap_logger` — structured logs, Dio inspection and logcat protection.
+- **[MobRig](https://github.com/TheJenilDGohel/MobRig)** — MCP device automation · **[Root/Jailbreak plugin](https://github.com/TheJenilDGohel/enhanced_jailbreak_root_detection)** ([pub.dev](https://pub.dev/packages/enhanced_jailbreak_root_detection)) — native mobile trust checks.
 
 ## 02 / Tech stack
-
-<div align="center">
-  <img src="assets/illustrated-tech-stack.webp" width="84%" alt="Illustrated 8-bit tech workbench with mobile devices, terminal, security shield, chip and backend servers." />
-</div>
 
 | Area | Tools &amp; technologies |
 | :--- | :--- |
@@ -34,7 +26,15 @@ I build mobile applications, developer tools and open-source packages. Flutter a
 | **Web, data &amp; cloud** | `TypeScript` `JavaScript` `React` `Next.js` `Node.js` `Express` `Tailwind CSS` `Supabase` `PostgreSQL` `Vercel` |
 | **Developer experience &amp; delivery** | `Git` `GitHub Actions` `Mason` `Dart Analyzer` `Unit &amp; BLoC tests` `pub.dev` `Fastlane` `Postman` |
 
-## 03 / Featured projects
+## 03 / What I build
+
+I build mobile applications, developer tools and open-source packages. Flutter and Dart are my home base; I work across native platform boundaries when the problem calls for it.
+
+- **Mobile architecture:** production-oriented Flutter patterns, reactive state, predictable networking, scaffolding and analyzer-enforced architecture.
+- **Mobile security:** Android and iOS root/jailbreak detection, tamper checks, native bridges and secure application design.
+- **AI &amp; developer tooling:** Model Context Protocol (MCP), device automation, local-first runtimes and coding-agent guardrails.
+
+## 04 / More about the projects
 
 ### [Flutter-RxDart-Base](https://github.com/TheJenilDGohel/Flutter-RxDart-Base) · [Documentation](https://thejenildgohel.github.io/Flutter-RxDart-Base/)
 
@@ -69,7 +69,7 @@ Cross-platform augmented reality plugin with ARKit and ARCore integration, built
 
 </details>
 
-## 04 / Latest writing
+## 05 / Latest writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Flutter Bench Results: AI Agents Ace State Management and Keep Failing Firebase Auth](https://thejenildgohel.medium.com/flutter-bench-results-ai-agents-ace-state-management-and-keep-failing-firebase-auth-020d8cc6c8a4?source=rss-237f5450cc5e------2)
