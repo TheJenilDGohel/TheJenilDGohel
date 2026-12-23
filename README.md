@@ -52,7 +52,7 @@ Flutter security plugin covering device root/jailbreak, app integrity, debugger 
 
 `Flutter` `Kotlin` `Swift` `Pigeon` `Security`
 
-### [ar_flutter_reloaded](https://github.com/TheJenilDGohel/ar_flutter_reloaded) · [pub.dev](https://pub.dev/packages/ar_flutter_reloaded)
+### [ar_flutter_reloaded](https://github.com/TheJenilDGohel/ar_flutter_reloaded)
 
 Cross-platform augmented reality plugin with ARKit and ARCore integration, built on earlier open-source AR plugin foundations.
 
