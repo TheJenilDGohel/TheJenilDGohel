@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/pixel-profile-hero.svg" width="100%" alt="Jenil D Gohel — Flutter and Dart, mobile security and AI tools. Pixel-art developer workstation." />
+<img src="assets/illustrated-profile-hero.webp" width="100%" alt="Jenil D Gohel — Flutter, mobile and AI. Illustrated 8-bit developer workstation at night." />
 
 # Jenil D Gohel
 
@@ -20,7 +20,9 @@ I build mobile applications, developer tools and open-source packages. Flutter a
 
 ## 02 / Tech stack
 
-<img src="assets/pixel-loadout.svg" width="100%" alt="Pixel-art engineering inventory: mobile, state, security, AI and MCP, backend, and tooling." />
+<div align="center">
+  <img src="assets/illustrated-tech-stack.webp" width="84%" alt="Illustrated 8-bit tech workbench with mobile devices, terminal, security shield, chip and backend servers." />
+</div>
 
 | Area | Tools &amp; technologies |
 | :--- | :--- |
@@ -78,4 +80,3 @@ Cross-platform augmented reality plugin with ARKit and ARCore integration, built
 
 [Read the full blog →](https://jenildgohel.vercel.app/blog) · [Medium](https://thejenildgohel.medium.com)
 
-<img src="assets/pixel-footer.svg" width="100%" alt="Keep building. Open source, engineering, writing." />
