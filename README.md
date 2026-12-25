@@ -6,7 +6,7 @@
 
 I'm **Jenil D Gohel**, a Flutter developer building open-source packages, secure mobile apps and AI developer tools.
 
-[Portfolio](https://jenildgohel.vercel.app) · [LinkedIn](https://linkedin.com/in/the-jenil-d-gohel) · [Medium](https://thejenildgohel.medium.com) · [X](https://x.com/TheJenilDGohel) · [Email](mailto:dev.jenildgohel@gmail.com)
+[Portfolio](https://jenildgohel.vercel.app) · [LinkedIn](https://www.linkedin.com/in/thejenildgohel/) · [Medium](https://thejenildgohel.medium.com) · [X](https://x.com/TheJenilDGohel) · [Email](mailto:dev.jenildgohel@gmail.com)
 
 ## 01 / Start here
 
