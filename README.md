@@ -72,11 +72,11 @@ Cross-platform augmented reality plugin with ARKit and ARCore integration, built
 ## 05 / Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [My Flutter Security Plugin Was Detecting Magisk. Then Dart Called It Unknown.](https://thejenildgohel.medium.com/my-flutter-security-plugin-was-detecting-magisk-then-dart-called-it-unknown-0bbf4894f9b7?source=rss-237f5450cc5e------2)
+- [ChatGPT Dots, Antigravity Mobile and Skydive: I Went Quiet for a Week](https://thejenildgohel.medium.com/chatgpt-dots-antigravity-mobile-and-skydive-i-went-quiet-for-a-week-4bd1bcd8dbfb?source=rss-237f5450cc5e------2)
 - [Flutter Bench Results: AI Agents Ace State Management and Keep Failing Firebase Auth](https://thejenildgohel.medium.com/flutter-bench-results-ai-agents-ace-state-management-and-keep-failing-firebase-auth-020d8cc6c8a4?source=rss-237f5450cc5e------2)
 - [Brook Flutter: GetX Rebuilt From the Ground Up? My 3.5 Years of RxDart Have Notes](https://thejenildgohel.medium.com/brook-flutter-getx-rebuilt-from-the-ground-up-my-3-5-years-of-rxdart-have-notes-d31937e80aaa?source=rss-237f5450cc5e------2)
-- [iDroid Explained: How iOS Runs Inside an Android App Without Emulation &lpar;What’s Real, What’s Broken&rpar;](https://thejenildgohel.medium.com/idroid-explained-how-ios-runs-inside-an-android-app-without-emulation-whats-real-what-s-broken-865c1eda0c78?source=rss-237f5450cc5e------2)
-- [LawfulRAT macOS Malware: The Rust Trojan That Works on Your Mac While Your Screen Stays Empty](https://meetcyber.net/lawfulrat-macos-malware-the-rust-trojan-that-works-on-your-mac-while-your-screen-stays-empty-bab74a2010a2?source=rss-237f5450cc5e------2)
-- [Rust Mobile OS for Old Phones: I Found Cheip OS and It’s the Idea I Had Last Week](https://thejenildgohel.medium.com/rust-mobile-os-for-old-phones-i-found-cheip-os-and-its-the-idea-i-had-last-week-40b3a8f3fbc1?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
+- [iDroid Explained: How iOS Runs Inside an Android App Without Emulation &lpar;What’s Real, What’s Broken&rpar;](https://thejenildgohel.medium.com/idroid-explained-how-ios-runs-inside-an-android-app-without-emulation-whats-real-what-s-broken-865c1eda0c78?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
 
 [Read the full blog →](https://jenildgohel.vercel.app/blog) · [Medium](https://thejenildgohel.medium.com)
 
