@@ -72,11 +72,11 @@ Cross-platform augmented reality plugin with ARKit and ARCore integration, built
 ## 05 / Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Install Flutter &amp; Dart on Windows, macOS and Linux](https://thejenildgohel.medium.com/install-flutter-dart-on-windows-macos-and-linux-6169a05d4f35?source=rss-237f5450cc5e------2)
+- [My Flutter Analyzer Said Exit 0. The Lint Diagnostic Never Arrived.](https://thejenildgohel.medium.com/my-flutter-analyzer-said-exit-0-the-lint-diagnostic-never-arrived-32a63019d3f7?source=rss-237f5450cc5e------2)
 - [What Is Flutter? Dart vs Flutter for Beginners](https://thejenildgohel.medium.com/what-is-flutter-dart-vs-flutter-for-beginners-12f05ba888cc?source=rss-237f5450cc5e------2)
 - [My Flutter Security Plugin Was Detecting Magisk. Then Dart Called It Unknown.](https://thejenildgohel.medium.com/my-flutter-security-plugin-was-detecting-magisk-then-dart-called-it-unknown-0bbf4894f9b7?source=rss-237f5450cc5e------2)
-- [ChatGPT Dots, Antigravity Mobile and Skydive: I Went Quiet for a Week](https://thejenildgohel.medium.com/chatgpt-dots-antigravity-mobile-and-skydive-i-went-quiet-for-a-week-4bd1bcd8dbfb?source=rss-237f5450cc5e------2)
-- [Flutter Bench Results: AI Agents Ace State Management and Keep Failing Firebase Auth](https://thejenildgohel.medium.com/flutter-bench-results-ai-agents-ace-state-management-and-keep-failing-firebase-auth-020d8cc6c8a4?source=rss-237f5450cc5e------2)
-- [Brook Flutter: GetX Rebuilt From the Ground Up? My 3.5 Years of RxDart Have Notes](https://thejenildgohel.medium.com/brook-flutter-getx-rebuilt-from-the-ground-up-my-3-5-years-of-rxdart-have-notes-d31937e80aaa?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
+- [ChatGPT Dots, Antigravity Mobile and Skydive: I Went Quiet for a Week](https://thejenildgohel.medium.com/chatgpt-dots-antigravity-mobile-and-skydive-i-went-quiet-for-a-week-4bd1bcd8dbfb?source=rss-237f5450cc5e------2)<!-- BLOG-POST-LIST:END -->
 
 [Read the full blog →](https://jenildgohel.vercel.app/blog) · [Medium](https://thejenildgohel.medium.com)
 
